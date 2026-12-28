@@ -34,6 +34,25 @@
 @media(min-width:941px) and (max-height:820px){#home{padding:10px;gap:12px}#home header{padding:13px 22px 28px}#home .summary{padding:8px}#home .ring{max-width:142px}#home .chart{height:145px}#home .pair article{padding:14px 18px}#home .shoe,#home #productPhoto{height:92px}#home .pair{margin-top:12px}#home b{font-size:27px}#home h1{font-size:30px}#home footer button{padding:8px 12px;font-size:14px}}
 @media(max-width:940px){#home{padding:10px}#home nav a{gap:6px}#home .pair article{padding:15px}#home .pair .row{flex-wrap:wrap}#home .pair progress{flex:1;min-width:90px}}
 @media(max-width:680px){#home aside{justify-content:center;gap:6px;padding:8px}#home nav{width:100%;justify-content:space-around}#home nav a{font-size:13px;gap:4px;margin:0}#home nav svg{width:17px}#home .pair{grid-template-columns:minmax(0,1fr)}#home header{padding:22px 10px 40px}#home header button{padding:10px 8px}#home .ring{max-width:118px}#home footer small{text-align:center}#home .chart text{font-size:15px}#home .metric{font-size:14px}}
+
+#meals{width:min(670px,96vw);max-height:92vh;max-height:92dvh;overflow:auto;padding:clamp(16px,3vw,30px);overscroll-behavior:contain}
+#meals button,#dietButton{font-size:14px;padding:10px 14px}
+#meals small{display:block;line-height:1.6}#meals a{display:inline;padding:0;background:none;text-decoration:underline}
+#meals form,#meals details{background:#f9f7ef;padding:14px;border-radius:16px;margin:12px 0}
+#meals details form{padding:0;margin-bottom:0}#meals summary{font-weight:650;cursor:pointer}
+.mealSummary{background:#edf3e5;border-radius:18px;padding:14px 18px;margin-top:12px}
+#dayTotal{font-size:22px;font-weight:750}#mealReward,#foodFeedback,#mealHint{font-size:14px;margin-top:6px}
+.mealGrid,#mealTabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+#mealTabs{grid-template-columns:repeat(4,1fr);margin-bottom:8px}
+#mealTabs button{padding:9px 0;background:#f0f1ea;color:#415236}#mealTabs [aria-pressed=true]{background:#486a3a;color:white}
+#meals label{font-size:14px;font-weight:600}#meals input,#meals select{display:block;min-width:0;width:100%;background:white;border:1px solid #d7ddcf;padding:10px;margin:5px 0 8px;font:inherit;border-radius:10px;color:inherit}
+#meals h3{margin:0 0 8px;font-size:17px}#meals form>button{margin-top:10px}#meals output{font-weight:700}
+#meals .foodRow{display:flex;align-items:center;gap:4px;border-bottom:1px solid #e5e8dd;padding:8px 0;font-size:14px}
+.foodRow span{flex:1;overflow-wrap:anywhere}.foodRow button{flex:none}#mealHint.over{color:#854718;background:#fff0dc;padding:10px;border-radius:10px}
+#suggestions{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:7px}#suggestions button,#meals .foodRow button{font-size:13px;padding:6px 9px}
+#home #dietButton{width:100%;display:flex;gap:12px;align-items:center;background:#eaf0dd;color:#39532e;margin:6px 0;font-size:16px}
+@media(max-width:940px){#home #dietButton{font-size:14px;padding:8px;gap:6px}}
+@media(max-width:680px){#home #dietButton,#home nav a{font-size:13px;padding:6px 3px;gap:3px;width:auto}#home #dietButton svg{width:16px}#home nav{flex-wrap:wrap}#meals .row{flex-wrap:wrap}#mealTabs button{font-size:12px}}
 </style>
 <section id="welcome" aria-label="Dear Me 시작 화면">
 <svg id="olive" viewBox="0 0 400 157" aria-hidden="true">
@@ -51,7 +70,7 @@
 <button class="secondary" id="signUp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21a7 7 0 0 1 14 0ZM19 8v6M16 11h6"/></svg>회원가입</button>
 <p id="notice" role="status">데모에서는 개인정보를 입력하지 않아요.</p></div></section>
 <main id="home" hidden>
-<aside><strong>☘ Dear Me</strong><nav><a href="#home"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10L12 3 21 10V21H15V14H9V21H3Z"/></svg>홈</a><a href="#today"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5H20V21H4ZM4 10H20M8 3V7M16 3V7M8 15L11 18 16 13"/></svg>오늘</a><a href="#report"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3V21H22M7 16V12M13 16V6M19 16V9"/></svg>리포트</a><a href="#reward"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8H21V12H3ZM5 12V21H19V12M12 8V21M12 8C2 8 5 -2 12 8C19 -2 22 8 12 8"/></svg>보상</a></nav></aside>
+<aside><strong>☘ Dear Me</strong><nav><a href="#home"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10L12 3 21 10V21H15V14H9V21H3Z"/></svg>홈</a><a href="#today"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5H20V21H4ZM4 10H20M8 3V7M16 3V7M8 15L11 18 16 13"/></svg>오늘</a><button id="dietButton"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3V9Q3 14 9 11V3M6 3V21M18 21V3Q12 7 13 14H18"/></svg>식단</button><a href="#report"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3V21H22M7 16V12M13 16V6M19 16V9"/></svg>리포트</a><a href="#reward"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8H21V12H3ZM5 12V21H19V12M12 8V21M12 8C2 8 5 -2 12 8C19 -2 22 8 12 8"/></svg>보상</a></nav></aside>
 <div><header>
 <svg viewBox="0 0 960 200" preserveAspectRatio="none" aria-hidden="true">
 <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fbefda"/><stop offset="1" stop-color="#fffaf0"/></linearGradient></defs>
@@ -75,6 +94,29 @@
 <svg class="shoe" viewBox="0 0 300 130" aria-label="러닝화 일러스트" role="img"><ellipse cx="151" cy="111" rx="120" ry="7" fill="#343e3020"/><g stroke="#b3b4a6" stroke-width="1.5"><path fill="#faf8f0" d="M26 83Q65 78 107 53L152 20Q164 14 175 37Q220 64 244 24Q255 17 263 44L276 85Q151 115 26 94Z"/><path fill="#dae0ce" d="M191 87Q221 47 258 47L271 80Z"/><path fill="#fff" d="M25 82Q65 103 176 82L274 69Q291 96 261 102L98 111Q19 109 25 82Z"/><path fill="#8aa27a" stroke="none" d="M102 84L174 48 203 57 158 61 136 81Z"/><path stroke-width="5" stroke-linecap="round" d="M147 31l17 9M133 40l16 9M119 49l16 9M105 58l16 9"/></g></svg>
 <p>러닝화</p><b id="money"></b> / 150,000원<div class="row"><progress id="goal" max="150000"></progress><span id="rate"></span></div><p id="message" role="status"></p></article></div>
 <footer><small>체험 종료 또는 새로고침 시 기록과 사진이 초기화돼요.</small><button class="secondary" id="reset">체험 초기화</button><button class="secondary" id="backHome">체험 종료</button></footer></div></main>
+
+<dialog id="meals" aria-labelledby="mealTitle">
+<div class="row"><h2 id="mealTitle">오늘의 식단</h2><button class="secondary" id="closeMeals">닫기</button></div>
+<small>가상 데이터 · 새로고침하거나 체험을 종료하면 초기화돼요.</small>
+<section class="mealSummary"><small>오늘 섭취 / 하루 유지 열량 추정치</small><div id="dayTotal"></div><p id="mealReward"></p></section>
+<details id="profileDetails"><summary>가상 프로필과 열량 기준 설정</summary>
+<form id="demoProfile"><div class="mealGrid">
+<label>성별<select id="sex"><option>여성</option><option>남성</option></select></label>
+<label>나이 (세)<input type="number" id="age" min="19" max="100" required value="30"></label>
+<label>키 (cm)<input id="heightCm" type="number" min="120" max="230" step="0.1" required value="165"></label>
+<label>체중 (kg)<input id="weightKg" type="number" min="30" max="250" step="0.1" required value="65"></label></div>
+<label>활동량<select id="activity"><option>비활동적</option><option selected>저활동적</option><option>활동적</option><option>매우 활동적</option></select></label>
+<small>일반 성인용 참고값이며 감량 목표가 아니에요. 임신·수유 중에는 적용하지 않아요. <a href="https://www.foodsafetykorea.go.kr/portal/board/boardDetail.do?bbs_no=bbs420&amp;menu_no=3714&amp;ntctxt_no=1069325" target="_blank" rel="noreferrer">식품안전나라 계산식 ↗</a></small>
+<button>추정치 적용</button></form></details>
+<div id="mealTabs" aria-label="끼니 선택"></div>
+<small>끼니별 배분 예시 · 아침 25% / 점심 35% / 저녁 30% / 간식 10%</small>
+<p id="mealHint" role="status"></p><div id="foodRows"></div>
+<form id="foodForm"><h3 id="foodHeading">음식 추가</h3>
+<label>음식 검색 또는 직접 입력<input id="foodName" maxlength="40" placeholder="예) 바나나" required autocomplete="off"></label>
+<div id="suggestions"></div><small>목록의 열량은 1회분 예시예요. 제품 표시값으로 수정할 수 있어요.</small>
+<div class="mealGrid"><label>1회 열량 (kcal)<input id="servingKcal" type="number" min="0" max="9999" required></label><label>섭취량 (회분)<input id="quantity" type="number" value="1" step="0.01" min="0.01" max="50" required></label></div>
+<div class="row"><output id="subtotal">0 kcal</output><button type="button" id="abandon" class="secondary" hidden>취소</button><button id="saveFood">기록 추가</button></div></form>
+<p role="status" id="foodFeedback"></p></dialog>
 <dialog id="entry"><form id="form"><h2>운동 기록</h2><p>오늘 목표 60분 · 현재 <span id="current"></span>분</p><p>목표를 달성하면 하루 한 번 1,000원이 가상 적립돼요.</p><br><label>추가할 운동 시간(분)<input id="minutes" type="number" min="1" max="300" required value="15"></label><div class="row"><button type="button" class="secondary" id="cancel">취소</button><button>기록 저장</button></div></form></dialog>
 <script>
 const el = id => document.getElementById(id);
@@ -87,10 +129,10 @@ const metrics = [
  ['수면',7,'시간','#f2e8ef','#866986','M10 3A9 9 0 1 0 21 15Q9 17 10 3M16 4H21L16 9H21']
 ];
 for(const [name,value,unit,bg,fg,path] of metrics){
- el('today').insertAdjacentHTML('beforeend','<div class="metric"><div class="icon" style="--bg:'+bg+';--fg:'+fg+'"><svg viewBox="0 0 24 24"><path d="'+path+'"/></svg></div>'+name+'<br><b '+(name==='운동'?'id="exercise"':'')+'>'+value+'</b> '+unit+'</div>');
+ el('today').insertAdjacentHTML('beforeend','<div class="metric"><div class="icon" style="--bg:'+bg+';--fg:'+fg+'"><svg viewBox="0 0 24 24"><path d="'+path+'"/></svg></div>'+name+'<br><b '+(name==='운동'?'id="exercise"':name==='섭취 열량'?'id="dailyKcal"':'')+'>'+value+'</b> '+unit+'</div>');
 }
 function render(){
- const amount = 85000 + (exercise >= 60 ? 1000 : 0);
+ const amount = 85000 + mealBonus + (exercise >= 60 ? 1000 : 0);
  el('exercise').textContent = exercise;
  el('current').textContent = exercise;
  el('money').textContent = amount.toLocaleString('ko-KR')+'원';
@@ -114,7 +156,6 @@ el('form').onsubmit = event=>{
  render();
 };
 el('reset').onclick = ()=>{exercise=45;el('form').reset();el('message').textContent='';render()};
-render();
 
 // 공개 데모는 계정 정보를 수집하지 않습니다.
 function displayDemo(active){
@@ -204,5 +245,88 @@ el('photoFile').onchange=async event=>{
  el('restore').hidden=false;
  el('photoStatus').textContent='이 사진은 체험 중에만 표시돼요.';
 };
+
+// 가상 식단. 한 행은 음식명, 1회분 열량, 회분 수입니다.
+const foods = [['바나나 1개',105],['달걀 1개',75],['우유 200ml',130],['현미밥 1공기',310],['닭가슴살 100g',165],['사과 1개',95],['샐러드 1접시',100],['고구마 100g',130],['두부 100g',85],['비빔밥 1그릇',600],['김밥 1줄',450],['흰밥 1공기',300],['플레인 요거트 100g',65],['아메리카노 1잔',5],['오트밀 40g',150],['식빵 1장',90],['아몬드 10알',70]];
+const periods=['아침','점심','저녁','간식'];
+const seedMeals=()=>[[['달걀 1개',75,2],['우유 200ml',130,1],['오트밀 40g',150,1]],[['비빔밥 1그릇',600,1]],[['닭가슴살 100g',165,1],['고구마 100g',130,1]], [['사과 1개',95,1]]];
+let diary=seedMeals(), selectedMeal=3, editIndex=-1, mealBonus=0;
+const energy=row=>Math.round(row[1]*row[2]);
+const mealSums=()=>diary.map(rows=>rows.reduce((t,row)=>t+energy(row),0));
+function estimate(){
+ const age=el('age').valueAsNumber, kg=el('weightKg').valueAsNumber, m=el('heightCm').valueAsNumber/100;
+ const i=el('activity').selectedIndex;
+ return Math.round(el('sex').selectedIndex===0 ? 354-6.91*age+[1,1.12,1.27,1.45][i]*(9.36*kg+726*m) : 662-9.53*age+[1,1.11,1.25,1.48][i]*(15.91*kg+539.6*m));
+}
+let daily=estimate();
+function smallButton(text,action){
+ const button=document.createElement('button');button.type='button';button.className='secondary';button.textContent=text;button.onclick=action;return button;
+}
+function updateMeals(){
+ const sums=mealSums(),sum=sums.reduce((a,b)=>a+b,0);
+ el('dailyKcal').textContent=sum.toLocaleString('ko-KR');
+ el('dayTotal').textContent=sum.toLocaleString('ko-KR')+' / '+daily.toLocaleString('ko-KR')+' kcal';
+ el('mealReward').textContent=mealBonus?'오늘의 식단 기록 보상 300원 적립 완료':'새 음식을 기록하면 오늘 한 번 300원 적립';
+ el('mealTabs').replaceChildren();
+ periods.forEach((period,i)=>{
+  const button=smallButton(period+' '+sums[i],()=>{selectedMeal=i;clearFood();updateMeals()});
+  button.setAttribute('aria-pressed',String(i===selectedMeal));el('mealTabs').append(button);
+ });
+ const target=Math.round(daily*[.25,.35,.30,.10][selectedMeal]);
+ const delta=sums[selectedMeal]-target;
+ el('mealHint').classList.toggle('over',delta>0);
+ el('mealHint').textContent=periods[selectedMeal]+' '+sums[selectedMeal]+' kcal · 배분 기준 '+target+' kcal'+(delta>0?' — 예시보다 '+delta+' kcal 높아요. 한 끼보다 하루 전체 흐름을 살펴보세요.':'');
+ const holder=el('foodRows');holder.replaceChildren();
+ if(!diary[selectedMeal].length) holder.textContent='아직 기록이 없어요.';
+ diary[selectedMeal].forEach((row,i)=>{
+  const item=document.createElement('div');item.className='foodRow';const label=document.createElement('span');
+  label.textContent=row[0]+' × '+row[2]+' · '+energy(row)+' kcal';
+  item.append(label,smallButton('수정',()=>{
+   clearFood();editIndex=i;el('foodName').value=row[0];el('servingKcal').value=row[1];el('quantity').value=row[2];
+   el('foodHeading').textContent='음식 수정';el('saveFood').textContent='수정 저장';el('abandon').hidden=false;el('suggestions').replaceChildren();previewFood();el('quantity').focus();
+  }),smallButton('삭제',()=>{
+   diary[selectedMeal].splice(i,1);clearFood();updateMeals();el('foodFeedback').textContent='가상 기록을 삭제했어요.';
+  }));holder.append(item);
+ });
+ render();
+}
+function previewFood(){
+ const total=el('servingKcal').valueAsNumber*el('quantity').valueAsNumber;
+ el('subtotal').textContent=(Number.isFinite(total)&&total>=0?Math.round(total):0)+' kcal';
+}
+function searchFood(){
+ const query=el('foodName').value.trim().toLowerCase().replaceAll(' ','');
+ const holder=el('suggestions');holder.replaceChildren();
+ const matches=foods.filter(([name])=>name.toLowerCase().replaceAll(' ','').includes(query));
+ const exact=matches.find(([name])=>name===el('foodName').value.trim());
+ el('servingKcal').value=exact?exact[1]:'';previewFood();
+ matches.slice(0,5).forEach(([name,kcal])=>holder.append(smallButton(name+' · '+kcal,()=>{
+  el('foodName').value=name;el('servingKcal').value=kcal;holder.replaceChildren();previewFood();el('quantity').focus();
+ })));
+ if(!matches.length) holder.textContent='목록에 없으면 아래에 열량을 직접 입력하세요.';
+}
+function clearFood(){
+ editIndex=-1;el('foodForm').reset();el('foodHeading').textContent='음식 추가';el('saveFood').textContent='기록 추가';el('abandon').hidden=true;el('foodFeedback').textContent='';searchFood();
+}
+el('foodName').oninput=searchFood;
+el('quantity').oninput=el('servingKcal').oninput=previewFood;
+el('abandon').onclick=clearFood;
+el('foodForm').onsubmit=event=>{
+ event.preventDefault();const name=el('foodName').value.trim();if(!name){el('foodFeedback').textContent='음식 이름을 입력해 주세요.';return;}
+ const row=[name,el('servingKcal').valueAsNumber,el('quantity').valueAsNumber];
+ const editing=editIndex>=0;
+ if(editing) diary[selectedMeal][editIndex]=row;
+ else{diary[selectedMeal].push(row);mealBonus=300;}
+ clearFood();updateMeals();el('foodFeedback').textContent=periods[selectedMeal]+' 기록을 '+(editing?'수정':'추가')+'했어요.';
+};
+el('demoProfile').onsubmit=event=>{
+ event.preventDefault();daily=estimate();el('profileDetails').open=false;updateMeals();
+};
+el('dietButton').onclick=()=>{updateMeals();el('meals').showModal();el('meals').scrollTop=0};
+el('closeMeals').onclick=()=>el('meals').close();
+el('reset').addEventListener('click',()=>{
+ diary=seedMeals();selectedMeal=3;mealBonus=0;el('demoProfile').reset();el('profileDetails').open=false;daily=estimate();clearFood();updateMeals();
+});
+clearFood();updateMeals();
 </script>
 </html>
