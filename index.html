@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dear Me · 오늘의 기록</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f1e7;color:#233e2f;font:16px/1.5 system-ui,sans-serif;word-break:keep-all}main{max-width:1260px;margin:auto;padding:24px;display:grid;grid-template-columns:175px 1fr;gap:20px}aside,article,dialog{background:#fffefa;border:1px solid #eee8da;border-radius:24px;padding:26px;box-shadow:0 6px 18px #66491709}aside{padding:26px 14px}strong{font:bold 31px Georgia;display:block;text-align:center;margin-bottom:34px}a{display:block;text-decoration:none;color:inherit;padding:13px;border-radius:14px;margin:6px 0;font-weight:600}a:hover,a:first-child{background:#e4ebd4}header{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;padding:34px 24px 48px;overflow:hidden;border-radius:22px}header svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}h1,h2,p{margin:0}h1{font-size:clamp(24px,3vw,36px);letter-spacing:-1px}h2{font-size:19px;margin-bottom:12px}small,footer{color:#586955;font-size:14px}button,input{font:inherit;border-radius:15px;padding:12px 18px;border:0}button{background:#476539;color:white;cursor:pointer;font-weight:650}button:hover{background:#31482a}button.secondary{background:#edf0e5;color:#355032}input{border:1px solid #a2b19d;width:100%;margin:8px 0 18px}.summary{display:grid;grid-template-columns:1.4fr repeat(4,1fr);align-items:center;text-align:center;margin-top:-15px;position:relative;padding:18px 12px}.metric{border-left:1px solid #e6e7de;font-weight:600}.icon{display:grid;place-items:center;margin:0 auto 8px;border-radius:50%;width:52px;height:52px;background:var(--bg);color:var(--fg)}.icon svg{width:27px;height:27px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}b{font-size:clamp(22px,2.5vw,34px);letter-spacing:-1px}.ring{width:100%;max-width:200px;margin:auto}.pair{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin:18px 0}.chart{width:100%;display:block}.days,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:8px}.days{font-size:13px;color:#56684f}.shoe{display:block;width:100%;height:120px;background:radial-gradient(ellipse at bottom,#edead9,transparent 70%)}progress{accent-color:#779854;width:100%;height:20px}footer{padding:12px;flex-wrap:wrap}dialog{color:inherit;width:min(390px,94%)}dialog::backdrop{background:#152c2266}#message{color:#446234;font-weight:600;margin-top:8px}article:target{outline:2px solid #98ae81}
+@media(max-width:940px){main{display:block;padding:12px}aside,nav{display:flex;align-items:center;justify-content:space-between}aside{padding:8px 14px;margin-bottom:10px}strong{margin:0;font-size:24px}a{padding:8px;font-size:14px}}
+@media(max-width:680px){header{padding:22px 12px 42px}button{font-size:14px;padding:11px}strong{font-size:20px}.summary{grid-template-columns:1fr 1fr;gap:14px}.ring{grid-column:1/-1;width:126px}.metric{border:0}.pair{grid-template-columns:1fr}.icon{width:38px;height:38px}.icon svg{width:22px}.metric b{font-size:24px}article{padding:19px}h1{font-size:21px}a{padding:6px}}
+</style>
+<main id="home">
+<aside><strong>☘ Dear Me</strong><nav><a href="#home">홈</a><a href="#today">오늘</a><a href="#report">리포트</a><a href="#reward">보상</a></nav></aside>
+<div><header>
+<svg viewBox="0 0 960 200" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fbefda"/><stop offset="1" stop-color="#fffaf0"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0H960V200H0Z"/><circle fill="#fffdf5" cx="625" cy="62" r="36"/>
+<path fill="#c2d2c7" d="M180 180Q320 149 450 98T635 84Q730 13 822 45T960 33V200H180Z"/>
+<path fill="#a4bba5" d="M0 165Q200 120 430 155Q590 93 685 115Q810 57 960 100V200H0Z"/>
+<path fill="#819e74" d="M250 200Q550 128 650 150T960 107V200Z"/><path fill="#b6c68d" d="M0 143Q210 123 446 174Q740 136 960 160V200H0Z"/>
+<path fill="#597853" d="M554 193Q795 105 960 147V200H554Z"/><g fill="#476344"><ellipse cx="717" cy="138" rx="5" ry="21"/><ellipse cx="730" cy="136" rx="5" ry="24"/><ellipse cx="744" cy="137" rx="4" ry="17"/></g></svg>
+<div><small>체험용 · 가상 기록</small><h1>하루님, 안녕하세요</h1></div><button id="open">＋ 운동 기록</button></header>
+<article class="summary" id="today" aria-label="오늘의 건강 기록">
+<svg class="ring" viewBox="0 0 200 200" role="img" aria-label="운동, 수분, 수면 목표 달성률"><g id="arcs" transform="rotate(-90 100 100)" fill="none" stroke-width="14" stroke-linecap="round"></g><text id="percent" x="100" y="99" text-anchor="middle" fill="#3c602f" font-size="24" font-weight="bold"></text><text x="100" y="117" text-anchor="middle" font-size="12" fill="#415d38">운동</text></svg>
+</article>
+<div class="pair"><article id="report"><h2>체중 변화 · 최근 7일</h2><b>65.0</b> kg
+<svg class="chart" viewBox="0 0 420 165" role="img" aria-label="월요일 65.3kg에서 일요일 65kg까지의 예시 기록"><path stroke="#e0e6d9" d="M7 35H413M7 85H413M7 135H413"/><path fill="#e9efdc" d="M7 55L75 78 142 101 210 68 278 60 345 84 413 85V145H7Z"/><path id="line" fill="none" stroke="#6c904b" stroke-width="3" d="M7 55L75 78 142 101 210 68 278 60 345 84 413 85"/></svg>
+<div class="days"><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span><span>일</span></div></article>
+<article id="reward"><h2>보상 저금통</h2>
+<svg class="shoe" viewBox="0 0 300 130" aria-label="러닝화 일러스트" role="img"><ellipse cx="151" cy="111" rx="120" ry="7" fill="#343e3020"/><g stroke="#b3b4a6" stroke-width="1.5"><path fill="#faf8f0" d="M26 83Q65 78 107 53L152 20Q164 14 175 37Q220 64 244 24Q255 17 263 44L276 85Q151 115 26 94Z"/><path fill="#dae0ce" d="M191 87Q221 47 258 47L271 80Z"/><path fill="#fff" d="M25 82Q65 103 176 82L274 69Q291 96 261 102L98 111Q19 109 25 82Z"/><path fill="#8aa27a" stroke="none" d="M102 84L174 48 203 57 158 61 136 81Z"/><path stroke-width="5" stroke-linecap="round" d="M147 31l17 9M133 40l16 9M119 49l16 9M105 58l16 9"/></g></svg>
+<p>러닝화</p><b id="money"></b> / 150,000원<div class="row"><progress id="goal" max="150000"></progress><span id="rate"></span></div><p id="message" role="status"></p></article></div>
+<footer><span>가상 데이터로만 체험해 주세요. 새로고침하면 초기화돼요.</span><button class="secondary" id="reset">체험 초기화</button></footer></div></main>
+<dialog id="entry"><form id="form"><h2>운동 기록</h2><p>오늘 목표 60분 · 현재 <span id="current"></span>분</p><p>목표를 달성하면 하루 한 번 1,000원이 가상 적립돼요.</p><br><label>추가할 운동 시간(분)<input id="minutes" type="number" min="1" max="300" required value="15"></label><div class="row"><button type="button" class="secondary" id="cancel">취소</button><button>기록 저장</button></div></form></dialog>
+<script>
+const el = id => document.getElementById(id);
+// 체험용 데이터는 현재 페이지의 메모리에서만 관리합니다.
+let exercise = 45;
+const metrics = [
+ ['섭취 열량','1,420','kcal','#ffe8db','#c15d41','M12 8C1 1 2 23 10 21L12 20L14 21C22 23 23 1 12 8M12 6Q12 2 17 2Q16 6 12 6'],
+ ['운동',45,'분','#e6efd8','#537138','M2 9V15M5 6V18M8 8V16M8 12H16M16 8V16M19 6V18M22 9V15'],
+ ['수분','1.5','L','#def0e9','#297c76','M12 2Q-2 21 12 22Q26 21 12 2Z'],
+ ['수면',7,'시간','#f2e8ef','#866986','M10 3A9 9 0 1 0 21 15Q9 17 10 3M16 4H21L16 9H21']
+];
+for(const [name,value,unit,bg,fg,path] of metrics){
+ el('today').insertAdjacentHTML('beforeend','<div class="metric"><div class="icon" style="--bg:'+bg+';--fg:'+fg+'"><svg viewBox="0 0 24 24"><path d="'+path+'"/></svg></div>'+name+'<br><b '+(name==='운동'?'id="exercise"':'')+'>'+value+'</b> '+unit+'</div>');
+}
+function render(){
+ const amount = 85000 + (exercise >= 60 ? 1000 : 0);
+ el('exercise').textContent = exercise;
+ el('current').textContent = exercise;
+ el('money').textContent = amount.toLocaleString('ko-KR')+'원';
+ el('goal').value = amount;
+ el('rate').textContent = Math.round(amount/1500)+'%';
+ el('percent').textContent = Math.round(exercise/60*100)+'%';
+ el('arcs').innerHTML = [exercise/60,1.5/2,7/8].map((ratio,i)=>{
+  const circle = '<circle cx="100" cy="100" r="'+(90-i*19)+'" pathLength="100" ';
+  const color = ['#719748','#59b79e','#eba25c'][i];
+  return circle+'stroke="#eff0e8"/>'+circle+'stroke="'+color+'" stroke-dasharray="'+Math.min(100,ratio*100)+' 100"/>';
+ }).join('');
+}
+el('open').onclick = ()=> el('entry').showModal();
+el('cancel').onclick = ()=> el('entry').close();
+el('form').onsubmit = event=>{
+ event.preventDefault();
+ const before = exercise;
+ exercise += el('minutes').valueAsNumber;
+ el('message').textContent = before < 60 && exercise >= 60 ? '목표 달성! 1,000원 적립 완료' : '운동 기록을 저장했어요.';
+ el('entry').close();
+ render();
+};
+el('reset').onclick = ()=>{exercise=45;el('form').reset();el('message').textContent='';render()};
+render();
+</script>
+</html>
