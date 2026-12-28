@@ -2,13 +2,38 @@
 <html lang="ko">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dear Me · 오늘의 기록</title>
+<title>Dear Me · 시작하기</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f1e7;color:#233e2f;font:16px/1.5 system-ui,sans-serif;word-break:keep-all}main{max-width:1260px;margin:auto;padding:24px;display:grid;grid-template-columns:175px 1fr;gap:20px}aside,article,dialog{background:#fffefa;border:1px solid #eee8da;border-radius:24px;padding:26px;box-shadow:0 6px 18px #66491709}aside{padding:26px 14px}strong{font:bold 31px Georgia;display:block;text-align:center;margin-bottom:34px}a{display:block;text-decoration:none;color:inherit;padding:13px;border-radius:14px;margin:6px 0;font-weight:600}a:hover,a:first-child{background:#e4ebd4}header{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;padding:34px 24px 48px;overflow:hidden;border-radius:22px}header svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}h1,h2,p{margin:0}h1{font-size:clamp(24px,3vw,36px);letter-spacing:-1px}h2{font-size:19px;margin-bottom:12px}small,footer{color:#586955;font-size:14px}button,input{font:inherit;border-radius:15px;padding:12px 18px;border:0}button{background:#476539;color:white;cursor:pointer;font-weight:650}button:hover{background:#31482a}button.secondary{background:#edf0e5;color:#355032}input{border:1px solid #a2b19d;width:100%;margin:8px 0 18px}.summary{display:grid;grid-template-columns:1.4fr repeat(4,1fr);align-items:center;text-align:center;margin-top:-15px;position:relative;padding:18px 12px}.metric{border-left:1px solid #e6e7de;font-weight:600}.icon{display:grid;place-items:center;margin:0 auto 8px;border-radius:50%;width:52px;height:52px;background:var(--bg);color:var(--fg)}.icon svg{width:27px;height:27px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}b{font-size:clamp(22px,2.5vw,34px);letter-spacing:-1px}.ring{width:100%;max-width:200px;margin:auto}.pair{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin:18px 0}.chart{width:100%;display:block}.days,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:8px}.days{font-size:13px;color:#56684f}.shoe{display:block;width:100%;height:120px;background:radial-gradient(ellipse at bottom,#edead9,transparent 70%)}progress{accent-color:#779854;width:100%;height:20px}footer{padding:12px;flex-wrap:wrap}dialog{color:inherit;width:min(390px,94%)}dialog::backdrop{background:#152c2266}#message{color:#446234;font-weight:600;margin-top:8px}article:target{outline:2px solid #98ae81}
 @media(max-width:940px){main{display:block;padding:12px}aside,nav{display:flex;align-items:center;justify-content:space-between}aside{padding:8px 14px;margin-bottom:10px}strong{margin:0;font-size:24px}a{padding:8px;font-size:14px}}
 @media(max-width:680px){header{padding:22px 12px 42px}button{font-size:14px;padding:11px}strong{font-size:20px}.summary{grid-template-columns:1fr 1fr;gap:14px}.ring{grid-column:1/-1;width:126px}.metric{border:0}.pair{grid-template-columns:1fr}.icon{width:38px;height:38px}.icon svg{width:22px}.metric b{font-size:24px}article{padding:19px}h1{font-size:21px}a{padding:6px}}
+
+[hidden]{display:none!important}
+#welcome{min-height:100vh;min-height:100svh;position:relative;isolation:isolate;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5vw;padding:8vh max(7vw,(100vw - 1200px)/2) 14vh;background:radial-gradient(ellipse at 23% 95%,#ffe6bd,transparent 45%),#fcf3e6;color:#1f3923}
+#hills,#olive{position:absolute;z-index:-1;pointer-events:none}#hills{bottom:0;width:100%;height:19%}#olive{top:0;left:0;width:min(34vw,440px);filter:drop-shadow(8px 9px 7px #584e2026)}
+.brand{font:bold clamp(40px,5vw,72px) Georgia,serif;letter-spacing:-2px}.brand svg{width:.9em;vertical-align:middle}
+#welcome h1{font-size:clamp(24px,3.2vw,48px);line-height:1.45;letter-spacing:-.055em;margin:1em 0 .6em;font-weight:800}
+.greeting{padding:clamp(24px,3.6vw,56px);border-radius:46px;background:#fffdf8ed;box-shadow:0 18px 45px #64491d24;text-align:center;border:1px solid white}
+.greeting small{display:inline-block;background:#e3ebcf;color:#3c552a;padding:6px 21px;border-radius:24px;font-weight:700}.greeting h2{font-size:clamp(30px,3.2vw,48px);margin:18px 0 4px;letter-spacing:-.04em}.greeting p{color:#606955}.greeting button{display:flex;justify-content:center;align-items:center;gap:12px;width:100%;border-radius:40px;margin:12px 0 0;padding:14px;font-size:18px}.greeting button svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.greeting button.secondary{border:1.5px solid #93a584;background:transparent}.greeting button.secondary:hover{background:#edf2e2}#tryDemo{margin-top:26px;padding:18px;font-size:21px}.divider{display:flex;align-items:center;gap:14px;margin:26px 0 16px;font-size:15px}.divider:before,.divider:after{content:'';height:1px;background:#ccd3bb;flex:1}#notice{font-size:14px;margin-top:24px}#home aside strong{font-size:24px;white-space:nowrap}#backHome{font-size:14px;padding:10px}
+@media(max-width:780px){#welcome{grid-template-columns:1fr;gap:18px;padding:54px 6vw 100px;text-align:center}#welcome h1{font-size:23px;margin:10px 0}.greeting{width:min(100%,440px);margin:auto;border-radius:28px;padding:24px 20px}.greeting h2{margin-top:8px}.greeting button,#tryDemo{font-size:16px;padding:11px;margin-top:10px}.divider,#notice{margin:16px 0 0}#hills{height:95px}#olive{width:39vw}.intro>svg{display:none}#home aside strong{font-size:17px}#home aside{flex-wrap:wrap}#home footer{justify-content:center}}
 </style>
-<main id="home">
+<section id="welcome" aria-label="Dear Me 시작 화면">
+<svg id="olive" viewBox="0 0 400 157" aria-hidden="true">
+<defs><linearGradient id="leaf" x2="0" y2="1"><stop stop-color="#a2aa63"/><stop offset="1" stop-color="#435329"/></linearGradient><path id="blade" d="M0 0Q38 -28 94 0Q37 16 0 0" fill="url(#leaf)"/></defs>
+<path d="M-5 8Q143 75 270 -12M35 24L84 104M162 37L247 75" stroke="#77683b" stroke-width="3" fill="none"/>
+<use href="#blade" transform="translate(25 21) rotate(102)"/><use href="#blade" transform="translate(51 49) rotate(45)"/><use href="#blade" transform="translate(80 98) rotate(106) scale(.6)"/><use href="#blade" transform="translate(91 38) rotate(32)"/><use href="#blade" transform="translate(103 38) rotate(-32)"/><use href="#blade" transform="translate(168 35) rotate(69)"/><use href="#blade" transform="translate(204 55) rotate(24)"/><use href="#blade" transform="translate(223 16) rotate(38)"/><use href="#blade" transform="translate(240 8) rotate(8)"/><ellipse cx="59" cy="88" rx="12" ry="18" fill="#818530"/></svg>
+<svg id="hills" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true"><circle cx="350" cy="101" r="71" fill="#fff9ee"/><path fill="#ccd6bf" d="M0 80Q150 40 320 88T770 70T1150 55T1440 26V180H0Z"/><path fill="#a3b994" d="M0 130Q290 82 535 110T950 91T1440 86V180H0Z"/><path fill="#829d6a" d="M0 146Q300 103 710 155T1440 102V180H0Z"/><path fill="#bebf81" d="M250 180Q870 84 1440 134V180Z"/><path fill="#516e41" d="M715 180Q1210 68 1440 104V180Z"/><g fill="#4d683b"><ellipse cx="1210" cy="79" rx="7" ry="25"/><ellipse cx="1233" cy="72" rx="8" ry="32"/><ellipse cx="1254" cy="79" rx="6" ry="24"/></g></svg>
+<div class="intro"><div class="brand"><svg viewBox="0 0 60 70" aria-hidden="true"><path d="M4 65Q16 43 45 18" stroke="#607343" stroke-width="2" fill="none"/><path fill="#748d48" d="M14 50Q0 38 8 17Q23 28 14 50M18 45Q29 24 54 36Q39 50 18 45M32 30Q31 8 55 4Q50 24 32 30M9 58Q24 43 40 56Q25 63 9 58"/></svg> Dear Me</div>
+<h1>오늘의 노력이<br>내일의 나에게 주는 선물</h1>
+<svg width="168" height="40" viewBox="0 0 168 40" fill="none" stroke-width="8" stroke-linecap="round" aria-hidden="true"><path d="M5 33Q22 -2 57 14" stroke="#a1b26a"/><path d="M57 33Q74 1 106 14" stroke="#8fc9af"/><path d="M106 33Q134 -3 163 25" stroke="#f5b473"/></svg></div>
+<div class="greeting"><small>평가용 데모</small><h2>반가워요!</h2><p>가상 기록으로 자유롭게 둘러보세요.</p>
+<button id="tryDemo">체험하기 <span aria-hidden="true">→</span></button>
+<p class="divider">개인용 서비스</p>
+<button class="secondary" id="signIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg>로그인</button>
+<button class="secondary" id="signUp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21a7 7 0 0 1 14 0ZM19 8v6M16 11h6"/></svg>회원가입</button>
+<p id="notice" role="status">데모에서는 개인정보를 입력하지 않아요.</p></div></section>
+<main id="home" hidden>
 <aside><strong>☘ Dear Me</strong><nav><a href="#home">홈</a><a href="#today">오늘</a><a href="#report">리포트</a><a href="#reward">보상</a></nav></aside>
 <div><header>
 <svg viewBox="0 0 960 200" preserveAspectRatio="none" aria-hidden="true">
@@ -28,7 +53,7 @@
 <article id="reward"><h2>보상 저금통</h2>
 <svg class="shoe" viewBox="0 0 300 130" aria-label="러닝화 일러스트" role="img"><ellipse cx="151" cy="111" rx="120" ry="7" fill="#343e3020"/><g stroke="#b3b4a6" stroke-width="1.5"><path fill="#faf8f0" d="M26 83Q65 78 107 53L152 20Q164 14 175 37Q220 64 244 24Q255 17 263 44L276 85Q151 115 26 94Z"/><path fill="#dae0ce" d="M191 87Q221 47 258 47L271 80Z"/><path fill="#fff" d="M25 82Q65 103 176 82L274 69Q291 96 261 102L98 111Q19 109 25 82Z"/><path fill="#8aa27a" stroke="none" d="M102 84L174 48 203 57 158 61 136 81Z"/><path stroke-width="5" stroke-linecap="round" d="M147 31l17 9M133 40l16 9M119 49l16 9M105 58l16 9"/></g></svg>
 <p>러닝화</p><b id="money"></b> / 150,000원<div class="row"><progress id="goal" max="150000"></progress><span id="rate"></span></div><p id="message" role="status"></p></article></div>
-<footer><span>가상 데이터로만 체험해 주세요. 새로고침하면 초기화돼요.</span><button class="secondary" id="reset">체험 초기화</button></footer></div></main>
+<footer><span>가상 데이터로만 체험해 주세요. 새로고침하면 초기화돼요.</span><button class="secondary" id="reset">체험 초기화</button><button class="secondary" id="backHome">체험 종료</button></footer></div></main>
 <dialog id="entry"><form id="form"><h2>운동 기록</h2><p>오늘 목표 60분 · 현재 <span id="current"></span>분</p><p>목표를 달성하면 하루 한 번 1,000원이 가상 적립돼요.</p><br><label>추가할 운동 시간(분)<input id="minutes" type="number" min="1" max="300" required value="15"></label><div class="row"><button type="button" class="secondary" id="cancel">취소</button><button>기록 저장</button></div></form></dialog>
 <script>
 const el = id => document.getElementById(id);
@@ -69,5 +94,26 @@ el('form').onsubmit = event=>{
 };
 el('reset').onclick = ()=>{exercise=45;el('form').reset();el('message').textContent='';render()};
 render();
+
+// 공개 데모는 계정 정보를 수집하지 않습니다.
+function displayDemo(active){
+ el('welcome').hidden = active;
+ el('home').hidden = !active;
+ document.title = active ? 'Dear Me · 오늘의 기록' : 'Dear Me · 시작하기';
+ el(active ? 'open' : 'tryDemo').focus({preventScroll:true});
+ window.scrollTo(0,0);
+}
+el('tryDemo').onclick = ()=> displayDemo(true);
+el('backHome').onclick = ()=>{
+ el('reset').click();
+ el('notice').textContent = '데모에서는 개인정보를 입력하지 않아요.';
+ if(location.hash) location.hash = '';
+ displayDemo(false);
+};
+for (const id of ['signIn','signUp']) {
+ el(id).onclick = ()=>{
+  el('notice').textContent = el(id).textContent + '은' + ' 개인용 서비스에서만 가능해요. 위의 체험하기를 눌러 주세요.';
+ };
+}
 </script>
 </html>
