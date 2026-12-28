@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+*.tfstate*
+private/
+personal-data/
+backups/
+*.sqlite*
+*.db
+.DS_Store
+node_modules/
+*.log
