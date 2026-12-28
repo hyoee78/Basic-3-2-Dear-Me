@@ -17,6 +17,23 @@
 .greeting small{display:inline-block;background:#e3ebcf;color:#3c552a;padding:6px 21px;border-radius:24px;font-weight:700}.greeting h2{font-size:clamp(30px,3.2vw,48px);margin:18px 0 4px;letter-spacing:-.04em}.greeting p{color:#606955}.greeting button{display:flex;justify-content:center;align-items:center;gap:12px;width:100%;border-radius:40px;margin:12px 0 0;padding:14px;font-size:18px}.greeting button svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .greeting button.secondary{border:1.5px solid #93a584;background:transparent}.greeting button.secondary:hover{background:#edf2e2}#tryDemo{margin-top:26px;padding:18px;font-size:21px}.divider{display:flex;align-items:center;gap:14px;margin:26px 0 16px;font-size:15px}.divider:before,.divider:after{content:'';height:1px;background:#ccd3bb;flex:1}#notice{font-size:14px;margin-top:24px}#home aside strong{font-size:24px;white-space:nowrap}#backHome{font-size:14px;padding:10px}
 @media(max-width:780px){#welcome{grid-template-columns:1fr;gap:18px;padding:54px 6vw 100px;text-align:center}#welcome h1{font-size:23px;margin:10px 0}.greeting{width:min(100%,440px);margin:auto;border-radius:28px;padding:24px 20px}.greeting h2{margin-top:8px}.greeting button,#tryDemo{font-size:16px;padding:11px;margin-top:10px}.divider,#notice{margin:16px 0 0}#hills{height:95px}#olive{width:39vw}.intro>svg{display:none}#home aside strong{font-size:17px}#home aside{flex-wrap:wrap}#home footer{justify-content:center}}
+
+/* 체험 대시보드 */
+#home{padding:16px;gap:16px;grid-template-columns:178px minmax(0,1fr)}
+#home nav a{display:flex;align-items:center;gap:12px;background:none;color:#48614b}
+#home nav a:hover,#home nav a[aria-current]{background:#e5eed8;color:#26472e}
+#home nav svg,.sectionIcon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;flex:none}
+#home header{padding:21px 24px 36px}#home article{padding:19px 22px}#home .summary{padding:12px}#home .ring{max-width:172px}
+#home .pair{gap:14px;margin:14px 0 0;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
+#home h2{display:flex;gap:9px;align-items:center;margin:0;font-size:18px}#home .sectionIcon{color:#608144}
+#home .chart{margin-top:4px;overflow:visible}#home .chart text{fill:#395838;font:13px system-ui;font-weight:600}
+#home .shoe,#productPhoto{height:108px;width:100%;object-fit:contain;border-radius:14px;margin:6px 0;display:block}
+#home .photoAction{background:#f0f3e9;color:#426234;font-size:13px;padding:7px 11px;border-radius:12px}
+#home .rewardActions{display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end}
+#home .goalLine{font-size:14px;color:#53634d}#home progress{height:15px}#message:empty,#photoStatus:empty{display:none}#photoStatus{font-size:13px;color:#585f47}#home footer{padding:10px 0}#home footer small{flex:1 1 240px}
+@media(min-width:941px) and (max-height:820px){#home{padding:10px;gap:12px}#home header{padding:13px 22px 28px}#home .summary{padding:8px}#home .ring{max-width:142px}#home .chart{height:145px}#home .pair article{padding:14px 18px}#home .shoe,#home #productPhoto{height:92px}#home .pair{margin-top:12px}#home b{font-size:27px}#home h1{font-size:30px}#home footer button{padding:8px 12px;font-size:14px}}
+@media(max-width:940px){#home{padding:10px}#home nav a{gap:6px}#home .pair article{padding:15px}#home .pair .row{flex-wrap:wrap}#home .pair progress{flex:1;min-width:90px}}
+@media(max-width:680px){#home aside{justify-content:center;gap:6px;padding:8px}#home nav{width:100%;justify-content:space-around}#home nav a{font-size:13px;gap:4px;margin:0}#home nav svg{width:17px}#home .pair{grid-template-columns:minmax(0,1fr)}#home header{padding:22px 10px 40px}#home header button{padding:10px 8px}#home .ring{max-width:118px}#home footer small{text-align:center}#home .chart text{font-size:15px}#home .metric{font-size:14px}}
 </style>
 <section id="welcome" aria-label="Dear Me 시작 화면">
 <svg id="olive" viewBox="0 0 400 157" aria-hidden="true">
@@ -34,7 +51,7 @@
 <button class="secondary" id="signUp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21a7 7 0 0 1 14 0ZM19 8v6M16 11h6"/></svg>회원가입</button>
 <p id="notice" role="status">데모에서는 개인정보를 입력하지 않아요.</p></div></section>
 <main id="home" hidden>
-<aside><strong>☘ Dear Me</strong><nav><a href="#home">홈</a><a href="#today">오늘</a><a href="#report">리포트</a><a href="#reward">보상</a></nav></aside>
+<aside><strong>☘ Dear Me</strong><nav><a href="#home"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10L12 3 21 10V21H15V14H9V21H3Z"/></svg>홈</a><a href="#today"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5H20V21H4ZM4 10H20M8 3V7M16 3V7M8 15L11 18 16 13"/></svg>오늘</a><a href="#report"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3V21H22M7 16V12M13 16V6M19 16V9"/></svg>리포트</a><a href="#reward"><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8H21V12H3ZM5 12V21H19V12M12 8V21M12 8C2 8 5 -2 12 8C19 -2 22 8 12 8"/></svg>보상</a></nav></aside>
 <div><header>
 <svg viewBox="0 0 960 200" preserveAspectRatio="none" aria-hidden="true">
 <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fbefda"/><stop offset="1" stop-color="#fffaf0"/></linearGradient></defs>
@@ -47,13 +64,17 @@
 <article class="summary" id="today" aria-label="오늘의 건강 기록">
 <svg class="ring" viewBox="0 0 200 200" role="img" aria-label="운동, 수분, 수면 목표 달성률"><g id="arcs" transform="rotate(-90 100 100)" fill="none" stroke-width="14" stroke-linecap="round"></g><text id="percent" x="100" y="99" text-anchor="middle" fill="#3c602f" font-size="24" font-weight="bold"></text><text x="100" y="117" text-anchor="middle" font-size="12" fill="#415d38">운동</text></svg>
 </article>
-<div class="pair"><article id="report"><h2>체중 변화 · 최근 7일</h2><b>65.0</b> kg
-<svg class="chart" viewBox="0 0 420 165" role="img" aria-label="월요일 65.3kg에서 일요일 65kg까지의 예시 기록"><path stroke="#e0e6d9" d="M7 35H413M7 85H413M7 135H413"/><path fill="#e9efdc" d="M7 55L75 78 142 101 210 68 278 60 345 84 413 85V145H7Z"/><path id="line" fill="none" stroke="#6c904b" stroke-width="3" d="M7 55L75 78 142 101 210 68 278 60 345 84 413 85"/></svg>
-<div class="days"><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span><span>일</span></div></article>
-<article id="reward"><h2>보상 저금통</h2>
+<div class="pair"><article id="report"><div class="row"><h2><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3H20Q22 3 22 5V19Q22 21 20 21H4Q2 21 2 19V5Q2 3 4 3ZM7 8Q12 4 17 8L15 12H9ZM12 11L14 8"/></svg>체중 변화</h2><small>최근 7일 · 예시</small></div>
+<div class="row"><span><b>65.0</b> kg</span><small id="dateRange"></small></div>
+<svg class="chart" viewBox="0 0 420 158" role="img" aria-label="최근 7일 체중 예시">
+<defs><linearGradient id="trendFill" x2="0" y2="1"><stop stop-color="#adc98a" stop-opacity=".52"/><stop offset="1" stop-color="#adc98a" stop-opacity=".04"/></linearGradient></defs>
+<path stroke="#e1e9d9" stroke-dasharray="4 4" d="M28 32H392M28 75H392M28 118H392"/>
+<g id="trend"></g></svg></article>
+<article id="reward"><div class="row"><h2><svg class="sectionIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8H21V12H3ZM5 12V21H19V12M12 8V21M12 8C2 8 5 -2 12 8C19 -2 22 8 12 8"/></svg>보상 저금통</h2><div class="rewardActions"><button class="photoAction" id="choosePhoto">사진 변경</button><button class="photoAction" id="restore" hidden>원래대로</button></div></div>
+<input hidden id="photoFile" type="file" accept="image/png,image/jpeg,image/webp"><img id="productPhoto" alt="선택한 보상 상품" hidden><p role="status" id="photoStatus"></p>
 <svg class="shoe" viewBox="0 0 300 130" aria-label="러닝화 일러스트" role="img"><ellipse cx="151" cy="111" rx="120" ry="7" fill="#343e3020"/><g stroke="#b3b4a6" stroke-width="1.5"><path fill="#faf8f0" d="M26 83Q65 78 107 53L152 20Q164 14 175 37Q220 64 244 24Q255 17 263 44L276 85Q151 115 26 94Z"/><path fill="#dae0ce" d="M191 87Q221 47 258 47L271 80Z"/><path fill="#fff" d="M25 82Q65 103 176 82L274 69Q291 96 261 102L98 111Q19 109 25 82Z"/><path fill="#8aa27a" stroke="none" d="M102 84L174 48 203 57 158 61 136 81Z"/><path stroke-width="5" stroke-linecap="round" d="M147 31l17 9M133 40l16 9M119 49l16 9M105 58l16 9"/></g></svg>
 <p>러닝화</p><b id="money"></b> / 150,000원<div class="row"><progress id="goal" max="150000"></progress><span id="rate"></span></div><p id="message" role="status"></p></article></div>
-<footer><span>가상 데이터로만 체험해 주세요. 새로고침하면 초기화돼요.</span><button class="secondary" id="reset">체험 초기화</button><button class="secondary" id="backHome">체험 종료</button></footer></div></main>
+<footer><small>체험 종료 또는 새로고침 시 기록과 사진이 초기화돼요.</small><button class="secondary" id="reset">체험 초기화</button><button class="secondary" id="backHome">체험 종료</button></footer></div></main>
 <dialog id="entry"><form id="form"><h2>운동 기록</h2><p>오늘 목표 60분 · 현재 <span id="current"></span>분</p><p>목표를 달성하면 하루 한 번 1,000원이 가상 적립돼요.</p><br><label>추가할 운동 시간(분)<input id="minutes" type="number" min="1" max="300" required value="15"></label><div class="row"><button type="button" class="secondary" id="cancel">취소</button><button>기록 저장</button></div></form></dialog>
 <script>
 const el = id => document.getElementById(id);
@@ -115,5 +136,73 @@ for (const id of ['signIn','signUp']) {
   el('notice').textContent = el(id).textContent + '은' + ' 개인용 서비스에서만 가능해요. 위의 체험하기를 눌러 주세요.';
  };
 }
+
+// 날짜는 사용자 기기의 오늘을 기준으로 표시하고 체중은 가상 값만 사용합니다.
+const samples = [65.3,65.1,64.9,65.2,65.3,65.0,65.0];
+const now = new Date();
+const points = samples.map((weight,i)=>{
+ const date = new Date(now.getFullYear(),now.getMonth(),now.getDate()-6+i);
+ return {x:30+i*60,y:75-(weight-65)*115,label:(date.getMonth()+1)+'/'+date.getDate(),value:weight.toFixed(1)};
+});
+el('dateRange').textContent = points[0].label+' – '+points[6].label;
+let curve = 'M30 '+points[0].y;
+points.slice(1).forEach((p,i)=>{
+ const mid = p.x-30;
+ curve += ' C'+mid+' '+points[i].y+' '+mid+' '+p.y+' '+p.x+' '+p.y;
+});
+el('trend').innerHTML = '<path fill="url(#trendFill)" d="'+curve+' V120 H30 Z"/><path fill="none" stroke="#74964e" stroke-width="3" d="'+curve+'"/>' + points.map((p,i)=>
+ '<g transform="translate('+p.x+' 0)" text-anchor="middle"><circle cy="'+p.y+'" r="5" stroke="#608443" stroke-width="2.5" fill="'+(i===6?'#608443':'white')+'"/><text y="'+(p.y-14)+'">'+p.value+'</text><text y="145">'+p.label+'</text></g>'
+).join('');
+el('trend').parentNode.setAttribute('aria-label',points.map(p=>p.label+' '+p.value+'kg').join(', '));
+function highlightMenu(){
+ document.querySelectorAll('#home nav a').forEach(link=>{
+  if(link.hash===(location.hash||'#home')) link.setAttribute('aria-current','location');
+  else link.removeAttribute('aria-current');
+ });
+}
+window.addEventListener('hashchange',highlightMenu);
+highlightMenu();
+// 파일은 현재 브라우저 안에서만 표시합니다. 서버 전송이나 영구 저장은 없습니다.
+let photoUrl = '', photoVersion = 0;
+function clearPhoto(){
+ photoVersion++;
+ if(photoUrl) URL.revokeObjectURL(photoUrl);
+ photoUrl='';
+ el('productPhoto').removeAttribute('src');
+ el('productPhoto').hidden=true;
+ document.querySelector('.shoe').hidden=false;
+ el('restore').hidden=true;
+ el('photoStatus').textContent='';
+ el('photoFile').value='';
+}
+el('restore').onclick=clearPhoto;
+el('reset').addEventListener('click',clearPhoto);
+el('choosePhoto').onclick=()=>el('photoFile').click();
+el('photoFile').onchange=async event=>{
+ const file=event.target.files[0];
+ if(!file) return;
+ event.target.value='';
+ const ticket=++photoVersion;
+ if(!['image/png','image/jpeg','image/webp'].includes(file.type)||file.size>5*1024*1024){
+  el('photoStatus').textContent='5MB 이하의 JPG, PNG, WebP 사진을 선택해 주세요.';
+  return;
+ }
+ const url=URL.createObjectURL(file);
+ const preview=new Image();
+ preview.src=url;
+ try{await preview.decode()}catch{
+  URL.revokeObjectURL(url);
+  if(ticket===photoVersion) el('photoStatus').textContent='사진을 열 수 없어요. 다른 파일을 선택해 주세요.';
+  return;
+ }
+ if(ticket!==photoVersion){URL.revokeObjectURL(url);return;}
+ clearPhoto();
+ photoUrl=url;
+ el('productPhoto').src=url;
+ el('productPhoto').hidden=false;
+ document.querySelector('.shoe').hidden=true;
+ el('restore').hidden=false;
+ el('photoStatus').textContent='이 사진은 체험 중에만 표시돼요.';
+};
 </script>
 </html>
